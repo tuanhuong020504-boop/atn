@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Trang web mẫu</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Thêm link Font Awesome để hiển thị icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="header-top-content">
+            <div class="logo-info">
+                <img src="./img/logo.png" alt="Logo" class="logo">
+                <div class="site-title">
+                    <h1>ĐẠI HỌC THÁI NGUYÊN</h1>
+                    <p>TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG</p>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <!-- Nút bấm menu cho mobile, sử dụng icon ngôi nhà -->
+        <button class="mobile-menu-toggle" aria-label="Mở menu" aria-expanded="false">
+            <i class="fas fa-home"></i>
+        </button>
+        <ul class="menu-list" id="main-menu">
+            <li class="home-icon"><a href="#" aria-label="Trang chủ"><i class="fas fa-home"></i></a></li>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Đào tạo</a></li>
+            <li><a href="#">Khoa học công nghệ</a></li>
+            <li><a href="#">Hợp tác quốc tế</a></li>
+            <li><a href="#">Tuyển sinh</a></li>
+            <li><a href="#">Sinh viên</a></li>
+            <li><a href="#">Lịch tuần</a></li>
+            <li><a href="#">Ba công khai</a></li>
+            <li class="search-icon"><a href="#" aria-label="Tìm kiếm"><i class="fas fa-search"></i></a></li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <!-- Chuyển từ background-image sang thẻ img để responsive tốt hơn -->
+        <img src="./img/banner-top.png" alt="Banner trường đại học" class="banner-image">
+        <div class="banner-content"></div>
+    </section>
+
+    <section class="development-section">
+        <div class="container">
+            <h2 class="section-title">CHẶNG ĐƯỜNG PHÁT TRIỂN</h2>
+            <div class="development-content">
+
+                <div class="development-media">
+                    <img src="./img/anhnen1.jpg" alt="Giải thưởng Sao Khuê 2025 - IBLS" class="media-image">
+                </div>
+
+                <div class="development-stats">
+<h3 class="stats-year">2025</h3>
+<div class="stats-grid">
+
+                        <div class="stat-box blue-bg">
+                            <img src="./img/anhnen2.jpg" alt="Icon trình độ" class="stat-image">
+                            <div class="stat-content">
+                                <div class="stat-value">100%</div>
+                                <div class="stat-text">CBGV trình độ cao</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-box blue-bg">
+                            <img src="./img/anhnen3.jpg" alt="Icon diện tích" class="stat-image">
+                            <div class="stat-content">
+                                <div class="stat-value">87.413</div>
+                                <div class="stat-text">Diện tích sàn XD</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-box blue-bg">
+                            <img src="./img/anhnen4.jpg" alt="Icon ngành đào tạo" class="stat-image">
+                            <div class="stat-content">
+                                <div class="stat-value">27</div>
+                                <div class="stat-text">Ngành đào tạo</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-box blue-bg">
+                            <img src="./img/anhnen5.jpg" alt="Icon quy mô đào tạo" class="stat-image">
+                            <div class="stat-content">
+                                <div class="stat-value">> 10.000</div>
+                                <div class="stat-text">Quy mô đào tạo ĐHCQ</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">TIN TỨC - SỰ KIỆN</h2>
+
+            <div class="news-content-grid">
+
+                <div class="featured-news">
+
+                    <div class="news-box-featured">
+                        <img src="./img/z7146317120777_a94698f86f473852d98594f3038ba3e2.jpg" alt="Sao Khuê 2025" class="featured-image">
+                        <p class="news-caption">ICTU – Trường đại học duy nhất giành cú đúp giải thưởng Sao Khuê 2025</p>
+                    </div>
+
+                    <div class="news-box-featured">
+                        <img src="./img/z7146317173924_db97c5e5f098cf5b88c21b9e602316bc.jpg" alt="Open STEAM Day" class="featured-image">
+                        <p class="news-caption">“OPEN STEAM DAY”: Khơi dậy đam mê khám phá công nghệ cho học sinh</p>
+                    </div>
+
+                    <div class="news-box-featured">
+<img src="./img/z7146317211479_594d1d3645b2b825fb77aeedf6796af7.jpg" alt="Thai Nguyen Next Generation" class="featured-image">
+                        <p class="news-caption">Sôi động đêm nhạc “Thai Nguyen Next Generation”</p>
+                    </div>
+
+                    <div class="news-box-featured">
+                        <img src="./img/z7146317440393_f0f3996b48b958cb55db9f11172816bc.jpg" alt="Hợp tác Blockchain" class="featured-image">
+                        <p class="news-caption">Ký kết hợp tác về hướng nghiệp và đào tạo Blockchain</p>
+                    </div>
+                </div>
+
+                <div class="latest-news">
+
+                    <a href="#" class="list-news-item">
+                        <div class="news-date blue-bg">
+                            <span class="date-day">02</span>
+                            <span class="date-month">THÁNG 12</span>
+                        </div>
+                        <div class="news-summary">
+                            <p class="news-title">ICTU tổ chức thành công lễ bảo vệ luận văn thạc sĩ khoá 22 (2023-2025)</p>
+                            <p class="news-description">Trường Đại học Công nghệ Thông tin và Truyền thông (ICTU) vừa tổ chức thành công lễ bảo vệ an toàn giao thông</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="list-news-item">
+                        <div class="news-date blue-bg">
+                            <span class="date-day">26</span>
+                            <span class="date-month">THÁNG 10</span>
+                        </div>
+                        <div class="news-summary">
+                            <p class="news-title">ICTU tổ chức Chương trình tuyên truyền pháp luật về An toàn giao thông</p>
+                            <p class="news-description">Tối ngày 26/9/2025, tại Hội trường đa năng, Trường Đại học Công nghệ Thông tin và Truyền thông (ICTU) phối hợp cùng Phòng Cảnh sát Giao thông</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="list-news-item">
+                        <div class="news-date blue-bg">
+                            <span class="date-day">24</span>
+                            <span class="date-month">THÁNG 9</span>
+                        </div>
+                        <div class="news-summary">
+                            <p class="news-title">ICTU đón đoàn cán bộ, giảng viên và sinh viên Đại học Metropolitan Hong Kong (HKMU)</p>
+                            <p class="news-description">Trong hai ngày 22 - 23/9/2025, Trường Đại học Công nghệ Thông tin và Truyền thông (ICTU) - Đại học Thái Nguyên đã chào đón đoàn công tác từ khoa Khoa học...</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="list-news-item">
+<div class="news-date blue-bg">
+                            <span class="date-day">20</span>
+                            <span class="date-month">THÁNG 8</span>
+                        </div>
+                        <div class="news-summary">
+                            <p class="news-title">Đảng ủy đại học thái nguyên triển khai công tác tuyên truyền, quán triệt các quy định của trung...</p>
+                            <p class="news-description">Thực hiện công văn số 516-CV/BU ngày 15/9/2025 của Ban Thường vụ Đảng ủy ban Nhân dân tỉnh về việc tuyên truyền, quán triệt các quy định, kết luận của Trung...</p>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="view-more">
+                <a href="#" class="btn-view-more">Xem thêm</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="vision-mission-section">
+        <div class="container">
+            <h2 class="section-title white-text">TẦM NHÌN - SỨ MỆNH</h2>
+            <div class="vm-grid">
+
+                <div class="vm-box">
+                    <img src="./img/bn-vision-01.jpg" alt="Tầm Nhìn" class="vm-icon">
+                    <div class="vm-text">TẦM NHÌN</div>
+                </div>
+
+                <div class="vm-box">
+                    <img src="./img/bn-vision-02.jpg" alt="Sứ Mệnh" class="vm-icon">
+                    <div class="vm-text">SỨ MỆNH</div>
+                </div>
+
+                <div class="vm-box">
+                    <img src="./img/bn-vision-03.jpg" alt="Giá Trị Cốt Lõi" class="vm-icon">
+                    <div class="vm-text">GIÁ TRỊ CỐT LÕI</div>
+                </div>
+
+                <div class="vm-box">
+                    <img src="./img/bn-vision-04.jpg" alt="Triết Lý Giáo Dục" class="vm-icon">
+                    <div class="vm-text">TRIẾT LÝ GIÁO DỤC</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="majors-section">
+        <div class="container">
+            <h2 class="section-title">NHÓM NGÀNH ĐÀO TẠO</h2>
+
+            <div class="majors-grid">
+
+                <div class="major-box">
+                    <div class="major-image-container">
+                        <img src="./img/bn-cntt.jpg" alt="Công nghệ thông tin" class="major-image">
+                    </div>
+                    <div class="major-name">CÔNG NGHỆ THÔNG TIN</div>
+                </div>
+
+                <div class="major-box">
+                    <div class="major-image-container">
+                        <img src="./img/bn-ktkts.jpg" alt="Kỹ thuật - Công nghệ số" class="major-image">
+                    </div>
+                    <div class="major-name">KỸ THUẬT - CÔNG NGHỆ SỐ</div>
+                </div>
+
+                <div class="major-box">
+                    <div class="major-image-container">
+<img src="./img/bn-kts.jpg" alt="Kinh tế - Quản trị số" class="major-image">
+                    </div>
+                    <div class="major-name">KINH TẾ - QUẢN TRỊ SỐ</div>
+                </div>
+
+                <div class="major-box">
+                    <div class="major-image-container">
+                        <img src="./img/mt-ttbt.jpg" alt="Mỹ thuật - Truyền thông số" class="major-image">
+                    </div>
+                    <div class="major-name">MỸ THUẬT - TRUYỀN THÔNG SỐ</div>
+                </div>
+
+                <div class="major-box">
+                    <div class="major-image-container">
+                        <img src="./img/1-1.png" alt="Liên kết quốc tế - Chất lượng cao" class="major-image">
+                    </div>
+                    <div class="major-name">LIÊN KẾT QUỐC TẾ - CHẤT LƯỢNG CAO</div>
+                </div>
+
+                <div class="major-box">
+                    <div class="major-image-container">
+                        <img src="./img/2-2.png" alt="Ngôn ngữ cho Truyền thông" class="major-image">
+                    </div>
+                    <div class="major-name">NGÔN NGỮ CHO TRUYỀN THÔNG</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <p>&copy; 2025 Thiết kế bởi Duc Anh</p>
+  </footer>
+
+  <!-- Script để xử lý menu trên mobile -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const menuList = document.getElementById('main-menu');
+
+        menuToggle.addEventListener('click', function() {
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+            menuList.classList.toggle('active');
+        });
+    });
+  </script>
+
+</body>
+</html>
